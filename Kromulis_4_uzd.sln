@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37614.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kromulis_4_uzd", "Kromulis_4_uzd\Kromulis_4_uzd.csproj", "{6FC7E389-519A-495F-9673-50CAC24BD434}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6FC7E389-519A-495F-9673-50CAC24BD434}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6FC7E389-519A-495F-9673-50CAC24BD434}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6FC7E389-519A-495F-9673-50CAC24BD434}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6FC7E389-519A-495F-9673-50CAC24BD434}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {54DBF5AE-FBEA-4699-A58D-7FF8E80D0B12}
+	EndGlobalSection
+EndGlobal
